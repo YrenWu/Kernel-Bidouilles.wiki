@@ -36,7 +36,5 @@ Il est chargé automatiquement par le PC et dont l'un des rôles est de charger 
 
 **Secteur de boot ou chargeur d'amorçage (bootloader) :** routine située sur le premier secteur d'une unité de stockage. Le MBR ou Master Boot Record est le nom donné au secteur du boot d'un disque dur.
 
-![](http://hpics.li/c330285)
-
-
+![](https://img4.hostingpics.net/pics/79606156os.png)
 
