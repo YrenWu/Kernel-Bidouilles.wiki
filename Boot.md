@@ -38,3 +38,20 @@ Il est chargé automatiquement par le PC et dont l'un des rôles est de charger 
 
 ![](https://img4.hostingpics.net/pics/79606156os.png)
 
+### Modes d'adressage du processeur
+
+Un microprocesseur possède deux modes d'exécution (sur une architecture x86-64):
+Le mode réel ou les adresses mémoires sont sur 16 bits, est utilisé au démarrage de l'ordinateur (lors du BIOS notamment). Le passage au mode protégé étends les adresses à 32 bit (Legacy Mode) ou 64 bits (Long Mode).
+
+Le passage au mode protégé est nécessaire pour pouvoir segmenter et paginer la mémoire ou pour protéger la mémoire en lui attribuant des niveaux de privilèges (ring).
+Les rings ou niveaux de prvilèges sont au nombre de 4 sur une architecture x86-64 ring 0 étant le niveau le plus élevé, ring 3 le plus bas. Ces deux niveaux de privilèges sont les plus communément utilisés.
+
+Dans ce projet GRUB permet de démarrarer le noyau après exécution des routines du BIOS et se charge du passage en mode protégé.
+
+GRUB est conforme au standar multiboot (el torito) qui a pour but d'uniformiser le processus de boot des systèmes d'exploitations.
+
+### Standard Multiboot
+* noyau executable en 32 bits
+* inclusion du header multiboot au début du noyau
+
+Le noyau doit donc être assemblé, compilé et linké et lancé dans qemu ou bochs dans le cas présent.
