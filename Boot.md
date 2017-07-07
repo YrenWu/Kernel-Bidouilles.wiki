@@ -35,9 +35,9 @@ Il est chargé automatiquement par le PC et dont l'un des rôles est de charger 
 
 ![](https://img4.hostingpics.net/pics/79606156os.png)
 
-### Modes d'adressage du processeur
+### Modes d'exécution du processeur
 
-Un microprocesseur possède deux modes d'exécution (sur une architecture x86-64):
+Un microprocesseur possède deux modes d'exécution (sur une architecture x86-64). 
 Le mode réel ou les adresses mémoires sont sur 16 bits, est utilisé au démarrage de l'ordinateur (lors du BIOS notamment). Le passage au mode protégé étends les adresses à 32 bit (Legacy Mode) ou 64 bits (Long Mode).
 
 Le passage au mode protégé est nécessaire pour pouvoir segmenter et paginer la mémoire ou pour protéger la mémoire en lui attribuant des niveaux de privilèges (ring).
