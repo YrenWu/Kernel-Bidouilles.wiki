@@ -9,11 +9,8 @@ Le flot d'exécution va passer par une série de routines afin de tester et d'in
 3. Système d'exploitation
 
 Sur un disque dur le premier secteur est le MBR, le bios le charge en mémoire et saute à sa première instruction. La partie 1 de grub (bootloader) est installé dans le MBR. Grub est composé de deux partie :
-
-→ stage 1
-
-→ stage 1.5 ou 2
-
+* stage 1
+* stage 1.5 ou 2
 Stage 1 charge stage 2, Stage 2 charge l'OS
 
 ### Définitions
