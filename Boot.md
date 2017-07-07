@@ -1,5 +1,3 @@
-# Boot
-
 La séquence de boot d'un système d'exploitation ou amorçage est l'étape au démarrage de l'ordinateur avant transfert de l'exécution au noyau.
 Le flot d'exécution va passer par une série de routines afin de tester et d'initialiser les composants de la carte mère, d'initialiser les structures nécessaires au bon fonctionnement de l'OS (mémoire, interruptions...), le  but final est le lancement du système d'exploitation.
 
